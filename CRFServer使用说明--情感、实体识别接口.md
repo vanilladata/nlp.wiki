@@ -27,7 +27,7 @@
 {
   "result":true,
   "errorMsg":"",
-  "datas":[
+  "respDatas":[
     {
       "tokens":["这个","冰箱","很好","快递","很","给力"],
       "lables":["BI","BI","BI","BI","BI","BI"，"BI"]
