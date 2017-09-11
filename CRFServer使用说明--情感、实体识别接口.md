@@ -19,6 +19,8 @@
     "这个冰箱很好，快递很给力！",
     "这个冰箱很好，快递很给力！"
   ]
+  "modelpath":"xxx",    #默认路径实在工程的模型文件夹下面:projectRoot-->crf-->model 文件夹
+  "modelname":"xxx"     #默认的模型名称为:model
 }
 ```
 
