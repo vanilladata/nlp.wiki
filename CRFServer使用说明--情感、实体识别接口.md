@@ -49,7 +49,7 @@
 "lables":CRF为每一个词做的标签。具体的标签的值可以参考标签字典。这个例子中的只是做了示例。
 ```
 
-##内部组件CRFPP调用接口说明:
+## 内部组件CRFPP调用接口说明:
 ```
 ###接口文件:crfppResult.py
 ###接口名称:crfppresult.crfpptest
