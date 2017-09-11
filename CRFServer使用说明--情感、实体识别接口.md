@@ -40,7 +40,7 @@
 }
 
 ##参数说明：
-"esult":表示服务端处理结果.true:处理成功。false:处理失败或者异常。
+"result":表示服务端处理结果.true:处理成功。false:处理失败或者异常。
 "errorMsg":服务端处理失败的原因说明。
 "respDatas":应答数据。文本处理的结果。
 "tokens":服务端针对一句评论分词的token。
