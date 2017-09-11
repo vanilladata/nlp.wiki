@@ -56,7 +56,7 @@
 ###接口参数说明:
      1.datas:需要打标签的文档列表。
      2.context:上下文参数
-         +---modelpath:指定模型路径
+         +---modelPath:指定模型路径
          +---modelName:模型文件名
 
 ```
