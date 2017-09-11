@@ -19,8 +19,8 @@
     "这个冰箱很好，快递很给力！",
     "这个冰箱很好，快递很给力！"
   ]
-  "modelpath":"xxx",    #默认路径实在工程的模型文件夹下面:projectRoot-->crf-->model 文件夹
-  "modelname":"xxx"     #默认的模型名称为:model
+  "modelPath":"xxx",    #默认路径实在工程的模型文件夹下面:projectRoot-->crf-->model 文件夹
+  "modelName":"xxx"     #默认的模型名称为:model
 }
 ```
 
@@ -47,4 +47,16 @@
 "respDatas":应答数据。文本处理的结果。
 "tokens":服务端针对一句评论分词的token。
 "lables":CRF为每一个词做的标签。具体的标签的值可以参考标签字典。这个例子中的只是做了示例。
+```
+
+##内部组件CRFPP调用接口说明:
+```
+###接口文件:crfppResult.py
+###接口名称:crfppresult.crfpptest
+###接口参数说明:
+     1.datas:需要打标签的文档列表。
+     2.context:上下文参数
+         +---modelpath:指定模型路径
+         +---modelName:模型文件名
+
 ```
