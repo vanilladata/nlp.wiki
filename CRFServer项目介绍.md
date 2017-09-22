@@ -56,5 +56,5 @@
 
   ```
   #使用nohup命令
-  nohup python servermaster.py --filelog -b 192.168.0.25 -p 8080 > /dev/null 2>&1 &
+  nohup python servermaster.py --filelog -b 192.168.0.25 -p 8000 > /dev/null 2>&1 &
   ```
